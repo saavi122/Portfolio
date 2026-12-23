@@ -23,7 +23,7 @@ export const SITE_META = {
     linkedin: 'https://www.linkedin.com/in/saavi-kotadia-47475632b/',
     leetcode: 'https://leetcode.com/u/saavikotadia/',
     email: 'kotadiasaavi2811@gmail.com',
-    resume: 'https://drive.google.com/file/d/1zEtEstudBqDKBG_DC5cX5Sdnxqqqh8h8/view?usp=drive_link',
+    resume: 'https://drive.google.com/file/d/1HWPxIGKMCe35lvJV8SbRgTf_eqSod5Lh/view?usp=sharing',
   },
   navLinks: [
     { id: 'about', label: 'About' },
